@@ -1,0 +1,352 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:linear-gradient(
+  135deg,
+  #0f172a,
+  #1e293b,
+  #334155
+  );
+  overflow:hidden;
+  color:white;
+  }
+  
+  
+  /* LAYOUT */
+  
+  .layout{
+  display:flex;
+  height:100vh;
+  }
+  
+  
+  /* SIDEBAR */
+  
+  #sidebar{
+  
+  width:140px;
+  
+  background:rgba(
+  15,
+  23,
+  42,
+  0.95
+  );
+  
+  backdrop-filter:blur(15px);
+  
+  padding:10px;
+  
+  overflow-y:auto;
+  
+  border-right:1px solid rgba(
+  255,
+  255,
+  255,
+  0.1
+  );
+  
+  box-shadow:
+  4px 0 20px rgba(
+  0,
+  0,
+  0,
+  0.3
+  );
+  
+  }
+  
+  
+  /* THUMBNAILS */
+  
+  .page-thumb{
+  
+  background:rgba(
+  255,
+  255,
+  255,
+  0.08
+  );
+  
+  padding:8px;
+  
+  margin-bottom:12px;
+  
+  border-radius:12px;
+  
+  cursor:pointer;
+  
+  transition:0.3s;
+  
+  border:1px solid rgba(
+  255,
+  255,
+  255,
+  0.1
+  );
+  
+  }
+  
+  .page-thumb:hover{
+  
+  transform:scale(1.05);
+  
+  background:rgba(
+  255,
+  255,
+  255,
+  0.15
+  );
+  
+  }
+  
+  .page-thumb canvas{
+  
+  width:100%;
+  
+  border-radius:8px;
+  
+  display:block;
+  
+  margin-bottom:5px;
+  
+  }
+  
+  
+  /* MAIN */
+  
+  .main{
+  
+  flex:1;
+  
+  display:flex;
+  
+  flex-direction:column;
+  
+  overflow:hidden;
+  
+  }
+  
+  
+  /* TOOLBAR */
+  
+  .toolbar{
+  
+  background:rgba(
+  15,
+  23,
+  42,
+  0.85
+  );
+  
+  backdrop-filter:blur(20px);
+  
+  padding:12px;
+  
+  display:flex;
+  
+  gap:10px;
+  
+  flex-wrap:wrap;
+  
+  align-items:center;
+  
+  border-bottom:1px solid rgba(
+  255,
+  255,
+  255,
+  0.1
+  );
+  
+  box-shadow:
+  0 5px 20px rgba(
+  0,
+  0,
+  0,
+  0.3
+  );
+  
+  }
+  
+  
+  /* BUTTONS */
+  
+  .toolbar button{
+  
+  border:none;
+  
+  padding:10px 16px;
+  
+  border-radius:12px;
+  
+  cursor:pointer;
+  
+  font-weight:bold;
+  
+  transition:0.3s;
+  
+  background:linear-gradient(
+  135deg,
+  #3b82f6,
+  #8b5cf6
+  );
+  
+  color:white;
+  
+  }
+  
+  .toolbar button:hover{
+  
+  transform:translateY(-2px);
+  
+  box-shadow:
+  0 6px 15px rgba(
+  59,
+  130,
+  246,
+  0.4
+  );
+  
+  }
+  
+  
+  /* INPUTS */
+  
+  .toolbar input{
+  
+  height:38px;
+  
+  border-radius:10px;
+  
+  border:none;
+  
+  padding:0 10px;
+  
+  }
+  
+  
+  /* VIEWER */
+  
+  #viewer{
+  
+  flex:1;
+  
+  overflow:auto;
+  
+  padding:30px;
+  
+  }
+  
+  
+  /* PAGE */
+  
+  .page-wrapper{
+  
+  position:relative;
+  
+  margin:auto;
+  
+  margin-bottom:30px;
+  
+  background:white;
+  
+  padding:10px;
+  
+  border-radius:15px;
+  
+  box-shadow:
+  0 8px 30px rgba(
+  0,
+  0,
+  0,
+  0.4
+  );
+  
+  }
+  
+  
+  /* PDF TEXT */
+  
+  .pdf-text{
+  
+  position:absolute;
+  
+  outline:none;
+  
+  padding:2px;
+  
+  cursor:text;
+  
+  z-index:2;
+  
+  }
+  
+  
+  /* USER ADDED TEXT */
+  
+  .text-box{
+  
+  position:absolute;
+  
+  padding:6px;
+  
+  background:white;
+  
+  border:2px dashed #3b82f6;
+  
+  border-radius:8px;
+  
+  cursor:move;
+  
+  z-index:3;
+  
+  color:black;
+  
+  }
+  
+  
+  /* SELECTED */
+  
+  .selected{
+  
+  outline:2px solid #8b5cf6;
+  
+  }
+  
+  
+  /* SCROLLBAR */
+  
+  ::-webkit-scrollbar{
+  
+  width:8px;
+  
+  }
+  
+  ::-webkit-scrollbar-track{
+  
+  background:#111827;
+  
+  }
+  
+  ::-webkit-scrollbar-thumb{
+  
+  background:#6366f1;
+  
+  border-radius:10px;
+  
+  }
+  
+  
+  /* MOBILE */
+  
+  @media(max-width:768px){
+  
+  #sidebar{
+  display:none;
+  }
+  
+  .toolbar{
+  justify-content:center;
+  }
+  
+  }

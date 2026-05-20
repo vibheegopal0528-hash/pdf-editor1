@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>QuickPDF Editor</title>
+
+<link
+rel="stylesheet"
+href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+<script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+
+<div id="sidebar">
+
+<h2 class="logo">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+QuickPDF
+
+</h2>
+
+</div>
+
+
+<!-- MAIN -->
+
+<div class="main">
+
+
+<!-- TOPBAR -->
+
+<div class="toolbar">
+
+<label class="upload-btn">
+
+<i class="fa-solid fa-upload"></i>
+
+Upload PDF
+
+<input
+type="file"
+id="pdfUpload"
+accept="application/pdf"
+hidden>
+
+</label>
+
+
+<button id="addText">
+
+<i class="fa-solid fa-font"></i>
+
+Add Text
+
+</button>
+
+
+<button id="savePDF">
+
+<i class="fa-solid fa-download"></i>
+
+Save
+
+</button>
+
+
+<button id="zoomIn">
+
+<i class="fa-solid fa-magnifying-glass-plus"></i>
+
+</button>
+
+
+<button id="zoomOut">
+
+<i class="fa-solid fa-magnifying-glass-minus"></i>
+
+</button>
+
+
+<span id="zoomLabel">
+
+100%
+
+</span>
+
+
+<input
+type="color"
+id="colorPicker"
+value="#000000">
+
+
+<input
+type="number"
+id="fontSize"
+value="16"
+min="8"
+max="72">
+
+</div>
+
+
+<!-- VIEWER -->
+
+<div id="viewer">
+
+<div class="empty-screen">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+<h1>QuickPDF Editor</h1>
+
+<p>
+
+Upload a PDF to start editing
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
